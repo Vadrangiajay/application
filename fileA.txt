@@ -1,2 +1,2 @@
-Hi this is file A
+Hi this is git file A
 this is the change
